@@ -66,9 +66,17 @@ function startStaticServer(rootDir) {
   });
 }
 
+const REQUIRED_OFFICIAL_FIELDS = [
+  "官方積雪深度",
+  "24 小時新雪",
+  "72 小時新雪",
+  "纜車開放數",
+  "雪道開放數",
+];
+
 async function assertCardsAndLayout(page, label) {
   await page.waitForSelector(".resort-card", { timeout: 10000 });
-  const result = await page.evaluate(() => {
+  const result = await page.evaluate((requiredFields) => {
     const docEl = document.documentElement;
     const scrollWidth = Math.max(docEl.scrollWidth, document.body.scrollWidth);
     const clientWidth = docEl.clientWidth;
@@ -81,7 +89,35 @@ async function assertCardsAndLayout(page, label) {
       const hasSource = /來源：/.test(text) && card.querySelectorAll(".source-meta a").length >= 3;
       const hasDualTime = /UTC\+9/.test(text) && /UTC\+8/.test(text);
       const hasVerdict = /僅依雪況/.test(text);
-      return { id, hasNumberOrNoData, hasSource, hasDualTime, hasVerdict };
+
+      const officialSection = card.querySelector('.data-section[data-section="official"]');
+      const fieldMap = {};
+      if (officialSection) {
+        for (const box of officialSection.querySelectorAll(".metric-box")) {
+          const lbl = box.querySelector(".metric-label")?.innerText?.trim() || "";
+          const val = box.querySelector(".metric-value")?.innerText?.trim() || "";
+          if (lbl) fieldMap[lbl] = val;
+        }
+      }
+      const missingFields = [];
+      const invalidFields = [];
+      for (const field of requiredFields) {
+        if (!(field in fieldMap)) {
+          missingFields.push(field);
+        } else if (!/^\d+(?:\s*cm|\s*\/\s*\d+)?$|^無資料$/.test(fieldMap[field])) {
+          invalidFields.push(`${field}="${fieldMap[field]}"`);
+        }
+      }
+
+      return {
+        id,
+        hasNumberOrNoData,
+        hasSource,
+        hasDualTime,
+        hasVerdict,
+        missingFields,
+        invalidFields,
+      };
     });
 
     const badgeText = document.getElementById("source-mode-badge")?.innerText?.trim() || "";
@@ -96,7 +132,7 @@ async function assertCardsAndLayout(page, label) {
       badgeText,
       updatedText,
     };
-  });
+  }, REQUIRED_OFFICIAL_FIELDS);
 
   if (result.cardCount !== 11) {
     throw new Error(`[${label}] Expected 11 resort cards, got ${result.cardCount}`);
@@ -118,6 +154,16 @@ async function assertCardsAndLayout(page, label) {
     }
     if (!c.hasVerdict) {
       throw new Error(`[${label}] Card ${c.id} missing「僅依雪況」verdict label`);
+    }
+    if (c.missingFields.length > 0) {
+      throw new Error(
+        `[${label}] Card ${c.id} missing required official fields: ${c.missingFields.join(", ")}`
+      );
+    }
+    if (c.invalidFields.length > 0) {
+      throw new Error(
+        `[${label}] Card ${c.id} has invalid official field values (expected number or「無資料」): ${c.invalidFields.join(", ")}`
+      );
     }
   }
 

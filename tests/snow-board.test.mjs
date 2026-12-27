@@ -15,7 +15,15 @@ import {
   resolveHourlyMapTimestamp,
 } from "../lib/parsers/amedas.mjs";
 import { parseSnowForecastHtml } from "../lib/parsers/snowForecast.mjs";
-import { parseHirafu, parsePrince } from "../lib/parsers/official.mjs";
+import {
+  parseAppi,
+  parseHakuba,
+  parseHirafu,
+  parseNozawa,
+  parsePrince,
+  parseRusutsu,
+  parseZao,
+} from "../lib/parsers/official.mjs";
 import { applyFallbackOnFailure, runFetch } from "../scripts/fetch.mjs";
 
 // ---------------------------------------------------------------------------
@@ -315,6 +323,94 @@ test("Official parsers extract exact numbers and reject WAF pages", () => {
   const wafRes = parsePrince("<html><script src='/_Incapsula_Resource'></script></html>");
   assert.equal(wafRes.ok, false);
   assert.equal(wafRes.status, "error");
+});
+
+test("Only explicitly labeled 24h snowfall populates freshSnow24hCm; Nozawa/Hakuba/Zao/APPI stay null", () => {
+  // Nozawa: blank overnight + 本日8時からの 5cm in やまびこエリア -> NOT 24h snowfall
+  const nozawaHtml = `
+    <div id="now_gelande">
+      <div class="flex-item">
+        <h4 class="sub-ttl">やまびこエリア<br><span class="font-en">標高：1,407m</span></h4>
+        <p><span class="update">12/27 14:04</span> 更新</p>
+        <table>
+          <tr><th>積雪量</th><td><span class="num">60</span>cm</td></tr>
+          <tr><th>昨日15時～8時<br />までの積雪量</th><td><span class="num"></span>cm</td></tr>
+          <tr><th>本日8時からの<br />積雪量</th><td><span class="num">5</span>cm</td></tr>
+        </table>
+      </div>
+      <div class="flex-item">
+        <h4 class="sub-ttl">上ノ平エリア<br><span class="font-en">標高：1,230m</span></h4>
+        <table>
+          <tr><th>積雪量</th><td><span class="num">50</span>cm</td></tr>
+          <tr><th>昨日15時～8時<br />までの積雪量</th><td><span class="num"></span>cm</td></tr>
+          <tr><th>本日8時からの<br />積雪量</th><td><span class="num"></span>cm</td></tr>
+        </table>
+      </div>
+    </div>
+  `;
+  const nozawa = parseNozawa(nozawaHtml, null, new Date("2026-12-27T09:00:00Z"));
+  assert.equal(nozawa.ok, true);
+  assert.equal(nozawa.snowDepthCm, 60);
+  assert.equal(nozawa.freshSnow24hCm, null);
+  assert.match(nozawa.freshSnowNote, /本日 8 時起新雪/);
+  assert.match(nozawa.freshSnowNote, /やまびこエリア 5 cm/);
+
+  // Verdict for Nozawa must NOT claim "24h 新雪"
+  const verdict = computeSnowVerdict(
+    {
+      official: {
+        status: "ok",
+        fetchedAt: "2026-12-27T11:30:00Z",
+        snowDepthCm: nozawa.snowDepthCm,
+        freshSnow24hCm: nozawa.freshSnow24hCm,
+      },
+      forecast: {
+        status: "ok",
+        fetchedAt: "2026-12-27T11:30:00Z",
+        days: [
+          { date: "2026-12-27", snowCm: 1, tempMinC: -8, tempMaxC: -6 },
+          { date: "2026-12-28", snowCm: 7, tempMinC: -4, tempMaxC: -1 },
+          { date: "2026-12-29", snowCm: 31, tempMinC: -5, tempMaxC: -3 },
+        ],
+      },
+    },
+    { nowMs: Date.parse("2026-12-27T12:00:00Z"), staleHours: 6 }
+  );
+  assert.doesNotMatch(verdict.reason, /24h 新雪/);
+
+  // Hakuba: 今日の降雪(cm) is not explicitly 24h
+  const hakubaHtml = `
+    <div>WEATHER&SNOW REPORT 2026/12/27 08:27 現在
+      <table>
+        <tr><th>エリア</th><th>天気</th><th>気温(℃)</th><th>積雪(cm)</th><th>今日の降雪(cm)</th></tr>
+        <tr><td>黒菱</td><td>雪</td><td>-10</td><td>110</td><td>10</td></tr>
+      </table>
+    </div>
+    <div>LIFT STATUS</div>
+  `;
+  const hakuba = parseHakuba(hakubaHtml);
+  assert.equal(hakuba.ok, true);
+  assert.equal(hakuba.snowDepthCm, 110);
+  assert.equal(hakuba.freshSnow24hCm, null);
+  assert.match(hakuba.freshSnowNote, /黒菱 10 cm/);
+
+  // Zao & APPI: generic "新雪" without 24h period -> freshSnow24hCm must be null
+  const zao = parseZao(`<p>新雪：<span>0</span>cm</p><p>積雪：<span>25</span>cm</p>`);
+  assert.equal(zao.ok, true);
+  assert.equal(zao.freshSnow24hCm, null);
+  assert.match(zao.freshSnowNote, /新雪 0 cm/);
+
+  const appi = parseAppi(`<div>12月27日 18:00 更新 積雪 80cm 新雪 10cm</div>`, null, new Date("2026-12-27T09:00:00Z"));
+  assert.equal(appi.ok, true);
+  assert.equal(appi.freshSnow24hCm, null);
+  assert.match(appi.freshSnowNote, /新雪 10 cm/);
+
+  // Rusutsu: explicitly labeled 24時間降雪量 -> freshSnow24hCm populated
+  const rusutsu = parseRusutsu(
+    `更新日時：2026/12/27(日) 7:34 ウエストMt. 積雪量 40cm 24時間降雪量 +15cm Mt.イゾラ 積雪量 50cm 24時間降雪量 +20cm`
+  );
+  assert.equal(rusutsu.ok, true);
+  assert.equal(rusutsu.freshSnow24hCm, 20);
 });
 
 // ---------------------------------------------------------------------------

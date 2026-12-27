@@ -245,20 +245,28 @@ function renderOfficialSection(resort, staleHours) {
     badges.push(`<span class="badge-warn">${escapeHtml(statusLabelZh(off.status))}</span>`);
   }
 
-  const liftTile = hasLifts
-    ? `
+  const liftTile = `
       <div class="metric-box">
         <div class="metric-label">纜車開放數</div>
-        <div class="metric-value">${off.liftsOpen}${typeof off.liftsTotal === "number" ? ` / ${off.liftsTotal}` : ""}</div>
-      </div>`
-    : "";
+        <div class="metric-value ${hasLifts ? "" : "is-nodata"}">${
+          hasLifts
+            ? `${off.liftsOpen}${typeof off.liftsTotal === "number" ? ` / ${off.liftsTotal}` : ""}`
+            : "無資料"
+        }</div>
+      </div>`;
 
-  const courseTile = hasCourses
-    ? `
+  const courseTile = `
       <div class="metric-box">
         <div class="metric-label">雪道開放數</div>
-        <div class="metric-value">${off.coursesOpen}${typeof off.coursesTotal === "number" ? ` / ${off.coursesTotal}` : ""}</div>
-      </div>`
+        <div class="metric-value ${hasCourses ? "" : "is-nodata"}">${
+          hasCourses
+            ? `${off.coursesOpen}${typeof off.coursesTotal === "number" ? ` / ${off.coursesTotal}` : ""}`
+            : "無資料"
+        }</div>
+      </div>`;
+
+  const freshNoteHtml = off.freshSnowNote
+    ? `<div class="metric-sub">${escapeHtml(off.freshSnowNote)}</div>`
     : "";
 
   return `
@@ -288,6 +296,8 @@ function renderOfficialSection(resort, staleHours) {
         ${liftTile}
         ${courseTile}
       </div>
+
+      ${freshNoteHtml}
 
       ${renderSourceMeta(off, staleHours, {
         observedAt: off.officialUpdatedAt,
