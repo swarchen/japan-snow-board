@@ -1,0 +1,19 @@
+{
+  "name": "japan-snow-board",
+  "version": "1.0.0",
+  "private": true,
+  "description": "手機優先、繁體中文的日本雪場雪況資訊看板（Phase 1）",
+  "type": "module",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "verify-snow-board": "node scripts/verify-snow-board.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.52.0"
+  }
+}

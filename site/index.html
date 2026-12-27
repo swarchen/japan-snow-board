@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>日本雪場雪況看板｜今天與這週末哪裡雪最好</title>
+  <meta name="description" content="手機優先、繁體中文的日本 11 大滑雪場即時雪況看板：官方積雪、新雪、纜車雪道、6 日降雪預報與日本氣象廳 AMeDAS 交叉比對。">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <div>
+          <p class="eyebrow">JAPAN SNOW BOARD · PHASE 1 雪況</p>
+          <h1>日本雪場雪況看板</h1>
+          <p class="subtitle">一眼看出今天與這週末哪裡雪最好（僅依雪況，不含排隊推估）</p>
+        </div>
+      </div>
+
+      <section class="status-banner" id="data-status-banner" aria-live="polite">
+        <div class="status-row">
+          <span class="source-mode-badge is-loading" id="source-mode-badge">載入資料中…</span>
+          <button type="button" class="refresh-btn" id="refresh-btn">重新整理</button>
+        </div>
+        <div class="status-times" id="last-updated-text">資料最後更新：讀取中…</div>
+        <div class="status-note" id="source-health-text"></div>
+      </section>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="controls" aria-label="篩選與排序">
+      <div class="region-tabs" id="region-tabs" role="tablist" aria-label="依地區篩選">
+        <button type="button" class="region-tab is-active" data-region="all" role="tab" aria-selected="true">全部 (11)</button>
+        <button type="button" class="region-tab" data-region="hokkaido" role="tab" aria-selected="false">北海道</button>
+        <button type="button" class="region-tab" data-region="nagano" role="tab" aria-selected="false">長野</button>
+        <button type="button" class="region-tab" data-region="niigata" role="tab" aria-selected="false">新潟</button>
+        <button type="button" class="region-tab" data-region="tohoku" role="tab" aria-selected="false">東北</button>
+      </div>
+
+      <div class="sort-row">
+        <label for="sort-select" class="sort-label">排序方式</label>
+        <select id="sort-select" class="sort-select">
+          <option value="default">預設（北到南）</option>
+          <option value="depth_desc">官方積雪由高到低</option>
+          <option value="forecast3d_desc">未來 3 天預報降雪由多到少</option>
+          <option value="fresh24_desc">24h 新雪由多到少</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="resort-list" id="resort-list" aria-label="雪場雪況列表">
+      <div class="loading-placeholder">正在載入 11 個雪場的最新雪況資料…</div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>所有數字均標註原始來源與抓取時間（日本時間 UTC+9 / 台灣時間 UTC+8）。抓不到的值誠實顯示「無資料」，超過 <span id="footer-stale-hours">6</span> 小時未更新會明確標示「過期」。</p>
+      <p class="footer-sub">「去／再看看／避開」標示<strong>僅依雪況</strong>自動推導，資料不足時顯示「資料不足」。排隊人潮推估預計於 Phase 2 加入。</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
