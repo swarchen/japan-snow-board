@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T18:50:53.538Z",
+  "generatedAt": "2027-01-02T00:41:22.192Z",
   "staleThresholdHours": 6,
   "summary": {
     "totalResorts": 11,
-    "officialOk": 11,
+    "officialOk": 9,
     "forecastOk": 0,
     "amedasOk": 11
   },
@@ -20,78 +20,35 @@
         "sourceName": "二世谷格蘭比羅夫官方",
         "sourceUrl": "https://www.grand-hirafu.jp/snow/status/",
         "auxSourceUrl": null,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "officialUpdatedAt": "2027-01-01T07:41:00+09:00",
-        "snowDepthCm": 275,
-        "snowDepthNote": "山頂 275 cm / 山麓 100 cm",
-        "freshSnow24hCm": 10,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "officialUpdatedAt": "2027-01-02T07:27:00+09:00",
+        "snowDepthCm": 270,
+        "snowDepthNote": "山頂 270 cm / 山麓 90 cm",
+        "freshSnow24hCm": 40,
         "freshSnowNote": null,
         "freshSnow72hCm": null,
-        "liftsOpen": 7,
+        "liftsOpen": 6,
         "liftsTotal": 9,
-        "coursesOpen": 0,
+        "coursesOpen": 20,
         "coursesTotal": 22,
         "retainedFromPrevious": false
       },
       "forecast": {
         "sourceName": "Snow-Forecast.com",
         "sourceUrl": "https://www.snow-forecast.com/resorts/Niseko/6day/mid",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "robots_disallowed",
         "error": "robots.txt 回傳 HTTP 403，保守視為禁止",
-        "fetchedAt": "2027-01-01T10:58:11.602Z",
-        "elevationBand": "中腹 (mid)",
+        "fetchedAt": null,
+        "elevationBand": null,
         "elevationM": null,
-        "snow3dTotalCm": 60,
-        "snow6dTotalCm": 95,
-        "days": [
-          {
-            "date": "2027-01-01",
-            "snowCm": 21,
-            "tempMinC": -15,
-            "tempMaxC": -10,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-02",
-            "snowCm": 23,
-            "tempMinC": -12,
-            "tempMaxC": -10,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-03",
-            "snowCm": 16,
-            "tempMinC": -11,
-            "tempMaxC": -9,
-            "weatherZh": "中雪"
-          },
-          {
-            "date": "2027-01-04",
-            "snowCm": 10,
-            "tempMinC": -11,
-            "tempMaxC": -9,
-            "weatherZh": "中雪"
-          },
-          {
-            "date": "2027-01-05",
-            "snowCm": 13,
-            "tempMinC": -12,
-            "tempMaxC": -10,
-            "weatherZh": "中雪"
-          },
-          {
-            "date": "2027-01-06",
-            "snowCm": 12,
-            "tempMinC": -13,
-            "tempMaxC": -11,
-            "weatherZh": "中雪"
-          }
-        ],
-        "retainedFromPrevious": true
+        "snow3dTotalCm": null,
+        "snow6dTotalCm": null,
+        "days": null,
+        "retainedFromPrevious": false
       },
       "amedas": {
         "sourceName": "氣象廳 AMeDAS（倶知安）",
@@ -101,14 +58,14 @@
         "stationNameZh": "俱知安",
         "altitudeM": 176,
         "distanceKm": 6.1,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "observedAt": "2027-01-02T03:00:00+09:00",
-        "snowDepthCm": 98,
-        "snow24hCm": 22,
-        "tempC": -8.9,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "observedAt": "2027-01-02T09:00:00+09:00",
+        "snowDepthCm": 105,
+        "snow24hCm": 29,
+        "tempC": -8.6,
         "retainedFromPrevious": false
       }
     },
@@ -123,78 +80,35 @@
         "sourceName": "留壽都度假村官方",
         "sourceUrl": "https://rusutsu.com/snow-and-weather-report/",
         "auxSourceUrl": "https://rusutsu.com/lift-and-trail-status/",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "officialUpdatedAt": "2027-01-01T07:40:00+09:00",
-        "snowDepthCm": 65,
-        "snowDepthNote": "ウエストMt. 55cm / イーストMt. 60cm / Mt.イゾラ 65cm",
-        "freshSnow24hCm": 15,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "officialUpdatedAt": "2027-01-02T07:02:00+09:00",
+        "snowDepthCm": 70,
+        "snowDepthNote": "ウエストMt. 60cm / イーストMt. 60cm / Mt.イゾラ 70cm",
+        "freshSnow24hCm": 30,
         "freshSnowNote": null,
         "freshSnow72hCm": null,
-        "liftsOpen": 0,
+        "liftsOpen": 13,
         "liftsTotal": 18,
-        "coursesOpen": 45,
+        "coursesOpen": 44,
         "coursesTotal": 50,
         "retainedFromPrevious": false
       },
       "forecast": {
         "sourceName": "Snow-Forecast.com",
         "sourceUrl": "https://www.snow-forecast.com/resorts/RusutsuResort/6day/mid",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "robots_disallowed",
         "error": "robots.txt 回傳 HTTP 403，保守視為禁止",
-        "fetchedAt": "2027-01-01T10:58:11.602Z",
-        "elevationBand": "中腹 (mid)",
+        "fetchedAt": null,
+        "elevationBand": null,
         "elevationM": null,
-        "snow3dTotalCm": 48,
-        "snow6dTotalCm": 69,
-        "days": [
-          {
-            "date": "2027-01-01",
-            "snowCm": 19,
-            "tempMinC": -16,
-            "tempMaxC": -10,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-02",
-            "snowCm": 18,
-            "tempMinC": -13,
-            "tempMaxC": -11,
-            "weatherZh": "中雪"
-          },
-          {
-            "date": "2027-01-03",
-            "snowCm": 11,
-            "tempMinC": -13,
-            "tempMaxC": -10,
-            "weatherZh": "小雪"
-          },
-          {
-            "date": "2027-01-04",
-            "snowCm": 6,
-            "tempMinC": -12,
-            "tempMaxC": -10,
-            "weatherZh": "小雪"
-          },
-          {
-            "date": "2027-01-05",
-            "snowCm": 8,
-            "tempMinC": -13,
-            "tempMaxC": -10,
-            "weatherZh": "中雪"
-          },
-          {
-            "date": "2027-01-06",
-            "snowCm": 7,
-            "tempMinC": -15,
-            "tempMaxC": -12,
-            "weatherZh": "小雪"
-          }
-        ],
-        "retainedFromPrevious": true
+        "snow3dTotalCm": null,
+        "snow6dTotalCm": null,
+        "days": null,
+        "retainedFromPrevious": false
       },
       "amedas": {
         "sourceName": "氣象廳 AMeDAS（喜茂別）",
@@ -204,14 +118,14 @@
         "stationNameZh": "喜茂別",
         "altitudeM": 263,
         "distanceKm": 6.2,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "observedAt": "2027-01-02T03:00:00+09:00",
-        "snowDepthCm": 88,
-        "snow24hCm": 28,
-        "tempC": -10,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "observedAt": "2027-01-02T09:00:00+09:00",
+        "snowDepthCm": 97,
+        "snow24hCm": 41,
+        "tempC": -9.3,
         "retainedFromPrevious": false
       }
     },
@@ -226,9 +140,9 @@
         "sourceName": "富良野滑雪場官方（王子大飯店）",
         "sourceUrl": "https://www.princehotels.co.jp/ski/furano/winter/coursemap/",
         "auxSourceUrl": null,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
-        "status": "ok",
-        "error": null,
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
+        "status": "robots_disallowed",
+        "error": "robots.txt 回傳 HTML 或反爬驗證頁，保守跳過",
         "fetchedAt": "2027-01-01T18:50:53.538Z",
         "officialUpdatedAt": null,
         "snowDepthCm": 120,
@@ -240,64 +154,21 @@
         "liftsTotal": 11,
         "coursesOpen": 25,
         "coursesTotal": 28,
-        "retainedFromPrevious": false
+        "retainedFromPrevious": true
       },
       "forecast": {
         "sourceName": "Snow-Forecast.com",
         "sourceUrl": "https://www.snow-forecast.com/resorts/Furano/6day/mid",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "robots_disallowed",
         "error": "robots.txt 回傳 HTTP 403，保守視為禁止",
-        "fetchedAt": "2027-01-01T10:58:11.602Z",
-        "elevationBand": "中腹 (mid)",
+        "fetchedAt": null,
+        "elevationBand": null,
         "elevationM": null,
-        "snow3dTotalCm": 58,
-        "snow6dTotalCm": 81,
-        "days": [
-          {
-            "date": "2027-01-01",
-            "snowCm": 22,
-            "tempMinC": -15,
-            "tempMaxC": -7,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-02",
-            "snowCm": 25,
-            "tempMinC": -12,
-            "tempMaxC": -9,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-03",
-            "snowCm": 11,
-            "tempMinC": -12,
-            "tempMaxC": -10,
-            "weatherZh": "小雪"
-          },
-          {
-            "date": "2027-01-04",
-            "snowCm": 8,
-            "tempMinC": -14,
-            "tempMaxC": -9,
-            "weatherZh": "陣雪"
-          },
-          {
-            "date": "2027-01-05",
-            "snowCm": 4,
-            "tempMinC": -13,
-            "tempMaxC": -9,
-            "weatherZh": "小雪"
-          },
-          {
-            "date": "2027-01-06",
-            "snowCm": 11,
-            "tempMinC": -15,
-            "tempMaxC": -11,
-            "weatherZh": "小雪"
-          }
-        ],
-        "retainedFromPrevious": true
+        "snow3dTotalCm": null,
+        "snow6dTotalCm": null,
+        "days": null,
+        "retainedFromPrevious": false
       },
       "amedas": {
         "sourceName": "氣象廳 AMeDAS（富良野）",
@@ -307,14 +178,14 @@
         "stationNameZh": "富良野",
         "altitudeM": 173,
         "distanceKm": 3.4,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "observedAt": "2027-01-02T03:00:00+09:00",
-        "snowDepthCm": 48,
-        "snow24hCm": 12,
-        "tempC": -7.7,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "observedAt": "2027-01-02T09:00:00+09:00",
+        "snowDepthCm": 47,
+        "snow24hCm": 10,
+        "tempC": -7.2,
         "retainedFromPrevious": false
       }
     },
@@ -329,17 +200,17 @@
         "sourceName": "Hakuba Valley 官方（八方尾根）",
         "sourceUrl": "https://www.hakubavalley.com/weather/detail_happo/",
         "auxSourceUrl": null,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
         "officialUpdatedAt": "2027-01-01T07:25:00+09:00",
         "snowDepthCm": 180,
         "snowDepthNote": "黒菱 180cm",
         "freshSnow24hCm": null,
         "freshSnowNote": null,
         "freshSnow72hCm": null,
-        "liftsOpen": 15,
+        "liftsOpen": 11,
         "liftsTotal": 20,
         "coursesOpen": null,
         "coursesTotal": null,
@@ -348,59 +219,16 @@
       "forecast": {
         "sourceName": "Snow-Forecast.com",
         "sourceUrl": "https://www.snow-forecast.com/resorts/Happo-One/6day/mid",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "robots_disallowed",
         "error": "robots.txt 回傳 HTTP 403，保守視為禁止",
-        "fetchedAt": "2027-01-01T10:58:11.602Z",
-        "elevationBand": "中腹 (mid)",
+        "fetchedAt": null,
+        "elevationBand": null,
         "elevationM": null,
-        "snow3dTotalCm": 134,
-        "snow6dTotalCm": 193,
-        "days": [
-          {
-            "date": "2027-01-01",
-            "snowCm": 42,
-            "tempMinC": -11,
-            "tempMaxC": -8,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-02",
-            "snowCm": 72,
-            "tempMinC": -9,
-            "tempMaxC": -6,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-03",
-            "snowCm": 20,
-            "tempMinC": -10,
-            "tempMaxC": -8,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-04",
-            "snowCm": 21,
-            "tempMinC": -6,
-            "tempMaxC": -3,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-05",
-            "snowCm": 29,
-            "tempMinC": -8,
-            "tempMaxC": -4,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-06",
-            "snowCm": 9,
-            "tempMinC": -7,
-            "tempMaxC": -5,
-            "weatherZh": "中雪"
-          }
-        ],
-        "retainedFromPrevious": true
+        "snow3dTotalCm": null,
+        "snow6dTotalCm": null,
+        "days": null,
+        "retainedFromPrevious": false
       },
       "amedas": {
         "sourceName": "氣象廳 AMeDAS（白馬）",
@@ -410,14 +238,14 @@
         "stationNameZh": "白馬",
         "altitudeM": 701,
         "distanceKm": 2.2,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "observedAt": "2027-01-02T03:00:00+09:00",
-        "snowDepthCm": 42,
-        "snow24hCm": 19,
-        "tempC": -5.6,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "observedAt": "2027-01-02T09:00:00+09:00",
+        "snowDepthCm": 53,
+        "snow24hCm": 30,
+        "tempC": -5.3,
         "retainedFromPrevious": false
       }
     },
@@ -432,15 +260,15 @@
         "sourceName": "野澤溫泉滑雪場官方",
         "sourceUrl": "https://nozawaski.com/winter/course/",
         "auxSourceUrl": null,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "officialUpdatedAt": "2027-01-01T16:36:00+09:00",
-        "snowDepthCm": 100,
-        "snowDepthNote": "やまびこエリア 100cm / 上ノ平エリア 75cm / 日影エリア 75cm / 長坂エリア 50cm / 柄沢エリア 50cm",
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "officialUpdatedAt": "2027-01-02T08:35:00+09:00",
+        "snowDepthCm": 105,
+        "snowDepthNote": "やまびこエリア 105cm / 上ノ平エリア 85cm / 日影エリア 80cm / 長坂エリア 55cm / 柄沢エリア 55cm",
         "freshSnow24hCm": null,
-        "freshSnowNote": "昨日 15 時～8 時新雪 やまびこエリア 1 cm / 上ノ平エリア 0 cm / 日影エリア 0 cm / 長坂エリア 0 cm / 柄沢エリア 0 cm（官方）；本日 8 時起新雪 やまびこエリア 25 cm / 上ノ平エリア 17 cm / 日影エリア 0 cm / 長坂エリア 23 cm / 柄沢エリア 0 cm（官方）",
+        "freshSnowNote": "昨日 15 時～8 時新雪 やまびこエリア 26 cm / 上ノ平エリア 17 cm / 日影エリア 35 cm / 長坂エリア 35 cm / 柄沢エリア 30 cm（官方）；本日 8 時起新雪 日影エリア 0 cm / 柄沢エリア 0 cm（官方）",
         "freshSnow72hCm": null,
         "liftsOpen": null,
         "liftsTotal": null,
@@ -451,59 +279,16 @@
       "forecast": {
         "sourceName": "Snow-Forecast.com",
         "sourceUrl": "https://www.snow-forecast.com/resorts/Nozawa-Onsen/6day/mid",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "robots_disallowed",
         "error": "robots.txt 回傳 HTTP 403，保守視為禁止",
-        "fetchedAt": "2027-01-01T10:58:11.602Z",
-        "elevationBand": "中腹 (mid)",
+        "fetchedAt": null,
+        "elevationBand": null,
         "elevationM": null,
-        "snow3dTotalCm": 108,
-        "snow6dTotalCm": 150,
-        "days": [
-          {
-            "date": "2027-01-01",
-            "snowCm": 27,
-            "tempMinC": -10,
-            "tempMaxC": -8,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-02",
-            "snowCm": 63,
-            "tempMinC": -8,
-            "tempMaxC": -5,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-03",
-            "snowCm": 18,
-            "tempMinC": -9,
-            "tempMaxC": -8,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-04",
-            "snowCm": 12,
-            "tempMinC": -6,
-            "tempMaxC": -3,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-05",
-            "snowCm": 27,
-            "tempMinC": -7,
-            "tempMaxC": -4,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-06",
-            "snowCm": 3,
-            "tempMinC": -6,
-            "tempMaxC": -4,
-            "weatherZh": "小雪"
-          }
-        ],
-        "retainedFromPrevious": true
+        "snow3dTotalCm": null,
+        "snow6dTotalCm": null,
+        "days": null,
+        "retainedFromPrevious": false
       },
       "amedas": {
         "sourceName": "氣象廳 AMeDAS（野沢温泉）",
@@ -513,14 +298,14 @@
         "stationNameZh": "野澤溫泉",
         "altitudeM": 576,
         "distanceKm": 1.5,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "observedAt": "2027-01-02T03:00:00+09:00",
-        "snowDepthCm": 50,
-        "snow24hCm": 29,
-        "tempC": -5.9,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "observedAt": "2027-01-02T09:00:00+09:00",
+        "snowDepthCm": 49,
+        "snow24hCm": 31,
+        "tempC": -5.8,
         "retainedFromPrevious": false
       }
     },
@@ -535,17 +320,17 @@
         "sourceName": "志賀高原索道協會官方",
         "sourceUrl": "https://www.shigakogen-ski.or.jp/lift/index.php",
         "auxSourceUrl": null,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
         "officialUpdatedAt": null,
-        "snowDepthCm": 60,
-        "snowDepthNote": "各區域 20–60 cm（共 17 區）",
+        "snowDepthCm": 100,
+        "snowDepthNote": "各區域 20–100 cm（共 17 區）",
         "freshSnow24hCm": null,
         "freshSnowNote": null,
         "freshSnow72hCm": null,
-        "liftsOpen": 2,
+        "liftsOpen": 31,
         "liftsTotal": 47,
         "coursesOpen": null,
         "coursesTotal": null,
@@ -554,59 +339,16 @@
       "forecast": {
         "sourceName": "Snow-Forecast.com",
         "sourceUrl": "https://www.snow-forecast.com/resorts/Shiga-Kogen-Yakebitaiyama/6day/mid",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "robots_disallowed",
         "error": "robots.txt 回傳 HTTP 403，保守視為禁止",
-        "fetchedAt": "2027-01-01T10:58:11.602Z",
-        "elevationBand": "中腹 (mid)",
+        "fetchedAt": null,
+        "elevationBand": null,
         "elevationM": null,
-        "snow3dTotalCm": 70,
-        "snow6dTotalCm": 89,
-        "days": [
-          {
-            "date": "2027-01-01",
-            "snowCm": 22,
-            "tempMinC": -16,
-            "tempMaxC": -13,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-02",
-            "snowCm": 37,
-            "tempMinC": -13,
-            "tempMaxC": -10,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-03",
-            "snowCm": 11,
-            "tempMinC": -14,
-            "tempMaxC": -13,
-            "weatherZh": "小雪"
-          },
-          {
-            "date": "2027-01-04",
-            "snowCm": 4,
-            "tempMinC": -10,
-            "tempMaxC": -7,
-            "weatherZh": "小雪"
-          },
-          {
-            "date": "2027-01-05",
-            "snowCm": 15,
-            "tempMinC": -12,
-            "tempMaxC": -8,
-            "weatherZh": "中雪"
-          },
-          {
-            "date": "2027-01-06",
-            "snowCm": 0,
-            "tempMinC": -11,
-            "tempMaxC": -8,
-            "weatherZh": "小雪"
-          }
-        ],
-        "retainedFromPrevious": true
+        "snow3dTotalCm": null,
+        "snow6dTotalCm": null,
+        "days": null,
+        "retainedFromPrevious": false
       },
       "amedas": {
         "sourceName": "氣象廳 AMeDAS（草津）",
@@ -616,14 +358,14 @@
         "stationNameZh": "草津",
         "altitudeM": 1224,
         "distanceKm": 14.5,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "observedAt": "2027-01-02T03:00:00+09:00",
-        "snowDepthCm": 38,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "observedAt": "2027-01-02T09:00:00+09:00",
+        "snowDepthCm": 36,
         "snow24hCm": 16,
-        "tempC": -9,
+        "tempC": -6.8,
         "retainedFromPrevious": false
       }
     },
@@ -638,9 +380,9 @@
         "sourceName": "苗場滑雪場官方（王子大飯店）",
         "sourceUrl": "https://www.princehotels.co.jp/ski/naeba/winter/coursemap/",
         "auxSourceUrl": null,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
-        "status": "ok",
-        "error": null,
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
+        "status": "robots_disallowed",
+        "error": "robots.txt 回傳 HTML 或反爬驗證頁，保守跳過",
         "fetchedAt": "2027-01-01T18:50:53.538Z",
         "officialUpdatedAt": null,
         "snowDepthCm": 60,
@@ -652,64 +394,21 @@
         "liftsTotal": 12,
         "coursesOpen": 11,
         "coursesTotal": 24,
-        "retainedFromPrevious": false
+        "retainedFromPrevious": true
       },
       "forecast": {
         "sourceName": "Snow-Forecast.com",
         "sourceUrl": "https://www.snow-forecast.com/resorts/Naeba/6day/mid",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "robots_disallowed",
         "error": "robots.txt 回傳 HTTP 403，保守視為禁止",
-        "fetchedAt": "2027-01-01T10:58:11.602Z",
-        "elevationBand": "中腹 (mid)",
+        "fetchedAt": null,
+        "elevationBand": null,
         "elevationM": null,
-        "snow3dTotalCm": 81,
-        "snow6dTotalCm": 96,
-        "days": [
-          {
-            "date": "2027-01-01",
-            "snowCm": 24,
-            "tempMinC": -11,
-            "tempMaxC": -9,
-            "weatherZh": "陣雪"
-          },
-          {
-            "date": "2027-01-02",
-            "snowCm": 42,
-            "tempMinC": -10,
-            "tempMaxC": -6,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-03",
-            "snowCm": 15,
-            "tempMinC": -10,
-            "tempMaxC": -8,
-            "weatherZh": "陣雪"
-          },
-          {
-            "date": "2027-01-04",
-            "snowCm": 3,
-            "tempMinC": -7,
-            "tempMaxC": -4,
-            "weatherZh": "陣雪"
-          },
-          {
-            "date": "2027-01-05",
-            "snowCm": 11,
-            "tempMinC": -8,
-            "tempMaxC": -4,
-            "weatherZh": "陣雪"
-          },
-          {
-            "date": "2027-01-06",
-            "snowCm": 1,
-            "tempMinC": -8,
-            "tempMaxC": -6,
-            "weatherZh": "陣雪"
-          }
-        ],
-        "retainedFromPrevious": true
+        "snow3dTotalCm": null,
+        "snow6dTotalCm": null,
+        "days": null,
+        "retainedFromPrevious": false
       },
       "amedas": {
         "sourceName": "氣象廳 AMeDAS（湯沢）",
@@ -719,14 +418,14 @@
         "stationNameZh": "湯澤",
         "altitudeM": 332,
         "distanceKm": 16.8,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "observedAt": "2027-01-02T03:00:00+09:00",
-        "snowDepthCm": 44,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "observedAt": "2027-01-02T09:00:00+09:00",
+        "snowDepthCm": 41,
         "snow24hCm": 23,
-        "tempC": -5.3,
+        "tempC": -2.9,
         "retainedFromPrevious": false
       }
     },
@@ -741,78 +440,35 @@
         "sourceName": "GALA 湯澤官方",
         "sourceUrl": "https://gala.co.jp/winter/",
         "auxSourceUrl": "https://gala.co.jp/winter/gelande/",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
         "officialUpdatedAt": null,
-        "snowDepthCm": 80,
+        "snowDepthCm": 100,
         "snowDepthNote": null,
         "freshSnow24hCm": null,
         "freshSnowNote": null,
         "freshSnow72hCm": null,
-        "liftsOpen": 0,
-        "liftsTotal": 11,
-        "coursesOpen": 0,
+        "liftsOpen": 6,
+        "liftsTotal": 10,
+        "coursesOpen": 11,
         "coursesTotal": 21,
         "retainedFromPrevious": false
       },
       "forecast": {
         "sourceName": "Snow-Forecast.com",
         "sourceUrl": "https://www.snow-forecast.com/resorts/Gala-Yuzawa/6day/mid",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "robots_disallowed",
         "error": "robots.txt 回傳 HTTP 403，保守視為禁止",
-        "fetchedAt": "2027-01-01T10:58:11.602Z",
-        "elevationBand": "中腹 (mid)",
+        "fetchedAt": null,
+        "elevationBand": null,
         "elevationM": null,
-        "snow3dTotalCm": 120,
-        "snow6dTotalCm": 150,
-        "days": [
-          {
-            "date": "2027-01-01",
-            "snowCm": 32,
-            "tempMinC": -9,
-            "tempMaxC": -7,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-02",
-            "snowCm": 66,
-            "tempMinC": -8,
-            "tempMaxC": -4,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-03",
-            "snowCm": 22,
-            "tempMinC": -8,
-            "tempMaxC": -7,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-04",
-            "snowCm": 8,
-            "tempMinC": -4,
-            "tempMaxC": -2,
-            "weatherZh": "中雪"
-          },
-          {
-            "date": "2027-01-05",
-            "snowCm": 19,
-            "tempMinC": -6,
-            "tempMaxC": -3,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-06",
-            "snowCm": 3,
-            "tempMinC": -6,
-            "tempMaxC": -4,
-            "weatherZh": "小雪"
-          }
-        ],
-        "retainedFromPrevious": true
+        "snow3dTotalCm": null,
+        "snow6dTotalCm": null,
+        "days": null,
+        "retainedFromPrevious": false
       },
       "amedas": {
         "sourceName": "氣象廳 AMeDAS（湯沢）",
@@ -822,14 +478,14 @@
         "stationNameZh": "湯澤",
         "altitudeM": 332,
         "distanceKm": 1.4,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "observedAt": "2027-01-02T03:00:00+09:00",
-        "snowDepthCm": 44,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "observedAt": "2027-01-02T09:00:00+09:00",
+        "snowDepthCm": 41,
         "snow24hCm": 23,
-        "tempC": -5.3,
+        "tempC": -2.9,
         "retainedFromPrevious": false
       }
     },
@@ -844,12 +500,12 @@
         "sourceName": "赤倉溫泉滑雪場官方",
         "sourceUrl": "https://akakura-ski.com/gelande/",
         "auxSourceUrl": null,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "officialUpdatedAt": "2027-01-01T19:45:00+09:00",
-        "snowDepthCm": 90,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "officialUpdatedAt": "2027-01-02T07:30:00+09:00",
+        "snowDepthCm": 120,
         "snowDepthNote": null,
         "freshSnow24hCm": null,
         "freshSnowNote": null,
@@ -863,59 +519,16 @@
       "forecast": {
         "sourceName": "Snow-Forecast.com",
         "sourceUrl": "https://www.snow-forecast.com/resorts/Akakura-Shin-Akakura/6day/mid",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "robots_disallowed",
         "error": "robots.txt 回傳 HTTP 403，保守視為禁止",
-        "fetchedAt": "2027-01-01T10:58:11.602Z",
-        "elevationBand": "中腹 (mid)",
+        "fetchedAt": null,
+        "elevationBand": null,
         "elevationM": null,
-        "snow3dTotalCm": 103,
-        "snow6dTotalCm": 159,
-        "days": [
-          {
-            "date": "2027-01-01",
-            "snowCm": 28,
-            "tempMinC": -10,
-            "tempMaxC": -8,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-02",
-            "snowCm": 58,
-            "tempMinC": -8,
-            "tempMaxC": -5,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-03",
-            "snowCm": 17,
-            "tempMinC": -8,
-            "tempMaxC": -7,
-            "weatherZh": "小雪"
-          },
-          {
-            "date": "2027-01-04",
-            "snowCm": 15,
-            "tempMinC": -6,
-            "tempMaxC": -2,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-05",
-            "snowCm": 36,
-            "tempMinC": -7,
-            "tempMaxC": -4,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-06",
-            "snowCm": 5,
-            "tempMinC": -6,
-            "tempMaxC": -4,
-            "weatherZh": "小雪"
-          }
-        ],
-        "retainedFromPrevious": true
+        "snow3dTotalCm": null,
+        "snow6dTotalCm": null,
+        "days": null,
+        "retainedFromPrevious": false
       },
       "amedas": {
         "sourceName": "氣象廳 AMeDAS（関山）",
@@ -925,14 +538,14 @@
         "stationNameZh": "關山",
         "altitudeM": 349,
         "distanceKm": 6.4,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "observedAt": "2027-01-02T03:00:00+09:00",
-        "snowDepthCm": 36,
-        "snow24hCm": 24,
-        "tempC": -5.2,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "observedAt": "2027-01-02T09:00:00+09:00",
+        "snowDepthCm": 37,
+        "snow24hCm": 27,
+        "tempC": -2.2,
         "retainedFromPrevious": false
       }
     },
@@ -947,78 +560,35 @@
         "sourceName": "藏王溫泉滑雪場官方",
         "sourceUrl": "https://zaomountainresort.com/ski/",
         "auxSourceUrl": null,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "officialUpdatedAt": "2027-01-01T14:40:19+09:00",
-        "snowDepthCm": 35,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "officialUpdatedAt": "2027-01-02T08:26:06+09:00",
+        "snowDepthCm": 40,
         "snowDepthNote": null,
         "freshSnow24hCm": null,
-        "freshSnowNote": "新雪 0 cm（官方，未標示統計期間）",
+        "freshSnowNote": "新雪 10 cm（官方，未標示統計期間）",
         "freshSnow72hCm": null,
-        "liftsOpen": 21,
+        "liftsOpen": 23,
         "liftsTotal": 26,
-        "coursesOpen": 20,
+        "coursesOpen": 21,
         "coursesTotal": 24,
         "retainedFromPrevious": false
       },
       "forecast": {
         "sourceName": "Snow-Forecast.com",
         "sourceUrl": "https://www.snow-forecast.com/resorts/Yamagata-Zao-Onsen/6day/mid",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "robots_disallowed",
         "error": "robots.txt 回傳 HTTP 403，保守視為禁止",
-        "fetchedAt": "2027-01-01T10:58:11.602Z",
-        "elevationBand": "中腹 (mid)",
+        "fetchedAt": null,
+        "elevationBand": null,
         "elevationM": null,
-        "snow3dTotalCm": 45,
-        "snow6dTotalCm": 57,
-        "days": [
-          {
-            "date": "2027-01-01",
-            "snowCm": 13,
-            "tempMinC": -13,
-            "tempMaxC": -10,
-            "weatherZh": "中雪"
-          },
-          {
-            "date": "2027-01-02",
-            "snowCm": 23,
-            "tempMinC": -12,
-            "tempMaxC": -10,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-03",
-            "snowCm": 9,
-            "tempMinC": -12,
-            "tempMaxC": -9,
-            "weatherZh": "小雪"
-          },
-          {
-            "date": "2027-01-04",
-            "snowCm": 7,
-            "tempMinC": -8,
-            "tempMaxC": -6,
-            "weatherZh": "小雪"
-          },
-          {
-            "date": "2027-01-05",
-            "snowCm": 3,
-            "tempMinC": -10,
-            "tempMaxC": -8,
-            "weatherZh": "小雪"
-          },
-          {
-            "date": "2027-01-06",
-            "snowCm": 2,
-            "tempMinC": -10,
-            "tempMaxC": -6,
-            "weatherZh": "小雪"
-          }
-        ],
-        "retainedFromPrevious": true
+        "snow3dTotalCm": null,
+        "snow6dTotalCm": null,
+        "days": null,
+        "retainedFromPrevious": false
       },
       "amedas": {
         "sourceName": "氣象廳 AMeDAS（山形）",
@@ -1028,14 +598,14 @@
         "stationNameZh": "山形",
         "altitudeM": 153,
         "distanceKm": 10.6,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "observedAt": "2027-01-02T03:00:00+09:00",
-        "snowDepthCm": 16,
-        "snow24hCm": 17,
-        "tempC": -2.9,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "observedAt": "2027-01-02T09:00:00+09:00",
+        "snowDepthCm": 17,
+        "snow24hCm": 18,
+        "tempC": -1.2,
         "retainedFromPrevious": false
       }
     },
@@ -1050,15 +620,15 @@
         "sourceName": "安比高原官方",
         "sourceUrl": "https://www.appi.co.jp/snow-mountain-resort/info/",
         "auxSourceUrl": null,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "officialUpdatedAt": "2027-01-02T03:00:00+09:00",
-        "snowDepthCm": 140,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "officialUpdatedAt": "2027-01-02T09:18:00+09:00",
+        "snowDepthCm": 150,
         "snowDepthNote": null,
         "freshSnow24hCm": null,
-        "freshSnowNote": "新雪 1 cm（官方，未標示統計期間）",
+        "freshSnowNote": "新雪 20 cm（官方，未標示統計期間）",
         "freshSnow72hCm": null,
         "liftsOpen": 5,
         "liftsTotal": 6,
@@ -1069,59 +639,16 @@
       "forecast": {
         "sourceName": "Snow-Forecast.com",
         "sourceUrl": "https://www.snow-forecast.com/resorts/Appi-Kogen/6day/mid",
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "robots_disallowed",
         "error": "robots.txt 回傳 HTTP 403，保守視為禁止",
-        "fetchedAt": "2027-01-01T10:58:11.602Z",
-        "elevationBand": "中腹 (mid)",
+        "fetchedAt": null,
+        "elevationBand": null,
         "elevationM": null,
-        "snow3dTotalCm": 59,
-        "snow6dTotalCm": 83,
-        "days": [
-          {
-            "date": "2027-01-01",
-            "snowCm": 25,
-            "tempMinC": -15,
-            "tempMaxC": -10,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-02",
-            "snowCm": 22,
-            "tempMinC": -13,
-            "tempMaxC": -12,
-            "weatherZh": "大雪"
-          },
-          {
-            "date": "2027-01-03",
-            "snowCm": 12,
-            "tempMinC": -12,
-            "tempMaxC": -10,
-            "weatherZh": "中雪"
-          },
-          {
-            "date": "2027-01-04",
-            "snowCm": 14,
-            "tempMinC": -9,
-            "tempMaxC": -8,
-            "weatherZh": "中雪"
-          },
-          {
-            "date": "2027-01-05",
-            "snowCm": 7,
-            "tempMinC": -11,
-            "tempMaxC": -8,
-            "weatherZh": "陣雪"
-          },
-          {
-            "date": "2027-01-06",
-            "snowCm": 3,
-            "tempMinC": -11,
-            "tempMaxC": -9,
-            "weatherZh": "小雪"
-          }
-        ],
-        "retainedFromPrevious": true
+        "snow3dTotalCm": null,
+        "snow6dTotalCm": null,
+        "days": null,
+        "retainedFromPrevious": false
       },
       "amedas": {
         "sourceName": "氣象廳 AMeDAS（岩手松尾）",
@@ -1131,14 +658,14 @@
         "stationNameZh": "岩手松尾",
         "altitudeM": 272,
         "distanceKm": 9.8,
-        "lastAttemptAt": "2027-01-01T18:50:53.538Z",
+        "lastAttemptAt": "2027-01-02T00:41:22.192Z",
         "status": "ok",
         "error": null,
-        "fetchedAt": "2027-01-01T18:50:53.538Z",
-        "observedAt": "2027-01-02T03:00:00+09:00",
-        "snowDepthCm": 10,
+        "fetchedAt": "2027-01-02T00:41:22.192Z",
+        "observedAt": "2027-01-02T09:00:00+09:00",
+        "snowDepthCm": 8,
         "snow24hCm": 6,
-        "tempC": -6.1,
+        "tempC": -5.4,
         "retainedFromPrevious": false
       }
     }
